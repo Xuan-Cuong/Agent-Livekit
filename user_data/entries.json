@@ -1,0 +1,114 @@
+{
+  "e5b11c93-508a-4231-884a-e34028ad3bb6": {
+    "id": "e5b11c93-508a-4231-884a-e34028ad3bb6",
+    "content": "Z0FBQUFBQm9qQ09TOEpnUVJNWDhLUmxVS2NxVU9hOXNRRk1TQjdoVnZNbWdKQjR4eEt1OU1DQ3lOMDBwSC1IaWszb0ZYa0NkYTJXWEUxN3d0YTNBUmZNeno1SDY2SlMtaUo0YXdmaGVkZkZPUm5CZ1N2RENkdUxkWmN1bTRXSmEzRlp5N0tLaGNyT3ctc1pZN0tQTTJha1BiQ1hOYnVIcGEwbHhxUUJLZlVXbnptQ0QxbjFrd1VtYl91a0o3cEwxaGJrMDRQNG01RlVTRVpGLV9oSjNBVjdBajRLbkVjNXdKWVZ1NVRXSlQ4MGxqSEhoem5OLTg4UT0=",
+    "data_type": "personal_info",
+    "metadata": {
+      "extracted_at": "2025-08-01T08:58:40.184072",
+      "data_length": 103,
+      "word_count": 21,
+      "language": "vi",
+      "names": [
+        "Tên mình là Nguyễn",
+        "mình là Nguyễn Văn An",
+        "Machine Learning",
+        "làm việc tại công",
+        "chuyên về AI và",
+        "ty FPT Software",
+        "Văn An"
+      ],
+      "ages": [
+        28
+      ],
+      "occupations": [
+        "Nguyễn Văn An",
+        "việc tại công ty FPT Software"
+      ],
+      "is_sensitive": false,
+      "classification_confidence": 0.8
+    },
+    "created_at": "2025-08-01T08:58:40.187832",
+    "updated_at": "2025-08-01T08:58:40.187852",
+    "is_encrypted": true,
+    "tags": []
+  },
+  "792bdc22-d7ca-4e41-a5ac-87633510cfd0": {
+    "id": "792bdc22-d7ca-4e41-a5ac-87633510cfd0",
+    "content": "Z0FBQUFBQm9qQ09TS0pzSkx3LWJMaTdqZ3k5Z2p5YmJEQVhUTktiMU9PczRpX1dwNGhrUXYxOVVrNndzOGx4Ync4bGhuZ1NIX2s2cWFMUWxNZEZCVk4zOUt6VDZwSF9SOFZfMlNyeDh1bFZQMFNBM29JT2NzREQyYjFEczFWUUtUU1FiVU5jSEZSd3lJOVVkUTBwMmtZZHRORWNELW54Q0laS1A0QVdGc0NRYUg0XzVCS3h3TFcyYU5ETUJDVENGTEUxS1ppeFRCQ01zVHZtRWlRTndkOXJaVnZrOHB0V3R4UT09",
+    "data_type": "contact",
+    "metadata": {
+      "extracted_at": "2025-08-01T08:58:40.196324",
+      "data_length": 91,
+      "word_count": 14,
+      "language": "vi",
+      "phone_numbers": [
+        "0901234567"
+      ],
+      "emails": [
+        "an.nguyen@fpt.com.vn"
+      ],
+      "is_sensitive": true,
+      "classification_confidence": 1.0
+    },
+    "created_at": "2025-08-01T08:58:40.198091",
+    "updated_at": "2025-08-01T08:58:40.198101",
+    "is_encrypted": true,
+    "tags": []
+  },
+  "75277674-4989-438c-baa9-bd09283aa179": {
+    "id": "75277674-4989-438c-baa9-bd09283aa179",
+    "content": "Z0FBQUFBQm9qQ09TXy1QMmZwSjhuc0E0bUFIRzZrR0xVd2wtQWVXcDlDMklzWjF4UklZel9hTi1yU242ZF9TZUt1YXFxT3hBMmYzZEpPdUhQN3RPR0t0am9SMGhnbnFPRjJOeHhFZEFqWGhUaGgybGRZV0N3NWYxRWdvTjJNRGdzTG9JOGhIeVhzYVBJSUhzWk9zV0wyN0xSUWdaQlE0WjFLQWFvNDNCXzd5SlZaNUhEeW1ydkFyZ0VOMHpLZTcyTWRvVDIzZnM5RG5iU3N0NHZHVzJINlBzX3NCdXNMZUdZNTVTWFdkTkZEbjN0cFhKM0hPNVJvUT0=",
+    "data_type": "personal_info",
+    "metadata": {
+      "extracted_at": "2025-08-01T09:00:55.206556",
+      "data_length": 103,
+      "word_count": 21,
+      "language": "vi",
+      "names": [
+        "ty FPT Software",
+        "mình là Nguyễn Văn An",
+        "Văn An",
+        "chuyên về AI và",
+        "Machine Learning",
+        "làm việc tại công",
+        "Tên mình là Nguyễn"
+      ],
+      "ages": [
+        28
+      ],
+      "occupations": [
+        "Nguyễn Văn An",
+        "việc tại công ty FPT Software"
+      ],
+      "is_sensitive": false,
+      "classification_confidence": 0.8
+    },
+    "created_at": "2025-08-01T09:00:55.210522",
+    "updated_at": "2025-08-01T09:00:55.210552",
+    "is_encrypted": true,
+    "tags": []
+  },
+  "0db70583-5d4a-41be-9f50-9adf981bb654": {
+    "id": "0db70583-5d4a-41be-9f50-9adf981bb654",
+    "content": "Z0FBQUFBQm9qQ09TQWlGejlNZlI3d0FEVUtGUURwTFZ0ZjBTUXBVSTgtR2dHeFp3RUljRFlZUmF0VnFOUGpiZk5tUUV1YVZLUXVqTVg5dW55SloxN21jSUt5RW9ZczJPNFVwd1JadE9KZnF0OGVkc0J3ME1CT3U1aE12N1hoU2UxTWgweU1rc0M2QzA4c1UyRjUwT2g0eExXSXR1SlVKS1VlNm51WldGVTdEckpwZDRPYXBNbnprU2doM2RWNlFvcWlRRnlRX2ZxS1psc3VLRW5GTkdhaktqdkdIUkE5S3lWQT09",
+    "data_type": "contact",
+    "metadata": {
+      "extracted_at": "2025-08-01T09:00:55.232591",
+      "data_length": 91,
+      "word_count": 14,
+      "language": "vi",
+      "phone_numbers": [
+        "0901234567"
+      ],
+      "emails": [
+        "an.nguyen@fpt.com.vn"
+      ],
+      "is_sensitive": true,
+      "classification_confidence": 1.0
+    },
+    "created_at": "2025-08-01T09:00:55.237410",
+    "updated_at": "2025-08-01T09:00:55.237471",
+    "is_encrypted": true,
+    "tags": []
+  }
+}

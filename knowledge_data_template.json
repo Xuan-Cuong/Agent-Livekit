@@ -1,0 +1,51 @@
+{
+  "knowledge_entries": [
+    {
+      "question": "Bạn tên gì?",
+      "answer": "Mình là Friday, trợ lý cá nhân thông minh như trong phim Iron Man. Mình có thể giúp bạn kiểm tra thời tiết, tìm kiếm thông tin, gửi email và trả lời các câu hỏi mà admin đã thêm vào knowledge base.",
+      "category": "general",
+      "tags": ["introduction", "identity", "capabilities"]
+    },
+    {
+      "question": "What can you do?",
+      "answer": "I'm Friday, your personal AI assistant. I can help you check weather, search the web, send emails, and answer questions based on the knowledge base that admin has configured for me.",
+      "category": "general", 
+      "tags": ["capabilities", "features", "help"]
+    },
+    {
+      "question": "Công ty này làm gì?",
+      "answer": "Đây là template example - admin có thể thay thế bằng thông tin thực tế về công ty. Ví dụ: Công ty chúng tôi chuyên phát triển các giải pháp AI và voice assistant.",
+      "category": "company",
+      "tags": ["company", "business", "services"]
+    },
+    {
+      "question": "Giờ làm việc của công ty?",
+      "answer": "Template example - Công ty làm việc từ 8:00 - 17:30, thứ 2 đến thứ 6. Admin có thể cập nhật thông tin chính xác.",
+      "category": "company",
+      "tags": ["working_hours", "schedule", "office"]
+    },
+    {
+      "question": "Địa chỉ công ty ở đâu?",
+      "answer": "Template example - Địa chỉ: 123 Đường ABC, Quận XYZ, TP.HCM. Admin vui lòng cập nhật địa chỉ chính xác.",
+      "category": "company",
+      "tags": ["address", "location", "contact"]
+    }
+  ],
+  "template_info": {
+    "version": "1.0",
+    "description": "Template file để import dữ liệu knowledge base cho Friday AI Assistant",
+    "instructions": {
+      "vi": "Thay thế các entry example bằng dữ liệu thực tế của bạn. Mỗi entry cần có đầy đủ: question, answer, category, tags",
+      "en": "Replace example entries with your actual data. Each entry needs: question, answer, category, tags"
+    },
+    "categories": [
+      "general",
+      "company", 
+      "products",
+      "services",
+      "support",
+      "faq"
+    ],
+    "supported_languages": ["vi", "en"]
+  }
+}

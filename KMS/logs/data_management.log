@@ -1,0 +1,896 @@
+2025-08-01 09:09:20,572 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpp4cn45w6", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.572613"}
+2025-08-01 09:09:20,573 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpp4cn45w6", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.572973"}
+2025-08-01 09:09:20,573 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpp4cn45w6
+2025-08-01 09:09:20,576 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.576601"}
+2025-08-01 09:09:20,577 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.577029",
+  "traceback": null
+}
+2025-08-01 09:09:20,615 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp77jj8gdw", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.615294"}
+2025-08-01 09:09:20,616 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp77jj8gdw", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.616013"}
+2025-08-01 09:09:20,616 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp77jj8gdw
+2025-08-01 09:09:20,618 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.618830"}
+2025-08-01 09:09:20,619 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.619152",
+  "traceback": null
+}
+2025-08-01 09:09:20,661 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp7315zse4", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.661103"}
+2025-08-01 09:09:20,661 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp7315zse4", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.661425"}
+2025-08-01 09:09:20,661 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp7315zse4
+2025-08-01 09:09:20,663 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 8, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.663325"}
+2025-08-01 09:09:20,663 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 8,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.663545",
+  "traceback": null
+}
+2025-08-01 09:09:20,704 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2s7ic_bl", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.704180"}
+2025-08-01 09:09:20,705 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2s7ic_bl", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.705080"}
+2025-08-01 09:09:20,705 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp2s7ic_bl
+2025-08-01 09:09:20,708 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:09:20.708663"}
+2025-08-01 09:09:20,709 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:09:20.709032",
+  "traceback": null
+}
+2025-08-01 09:09:20,766 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzt2ea8dx", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.766021"}
+2025-08-01 09:09:20,766 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzt2ea8dx", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.766264"}
+2025-08-01 09:09:20,766 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpzt2ea8dx
+2025-08-01 09:09:20,767 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:09:20.767657"}
+2025-08-01 09:09:20,767 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:09:20.767861",
+  "traceback": null
+}
+2025-08-01 09:09:20,813 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpdcw8eq2v", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.813593"}
+2025-08-01 09:09:20,813 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpdcw8eq2v", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.813820"}
+2025-08-01 09:09:20,813 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpdcw8eq2v
+2025-08-01 09:09:20,815 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "nonexistent-id", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.815060"}
+2025-08-01 09:09:20,815 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "nonexistent-id",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.815227",
+  "traceback": null
+}
+2025-08-01 09:09:20,850 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpx76pfrnh", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.850199"}
+2025-08-01 09:09:20,852 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpx76pfrnh", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.851978"}
+2025-08-01 09:09:20,852 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpx76pfrnh
+2025-08-01 09:09:20,855 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.855272"}
+2025-08-01 09:09:20,855 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.855805",
+  "traceback": null
+}
+2025-08-01 09:09:20,889 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzmosxd3o", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.889180"}
+2025-08-01 09:09:20,889 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzmosxd3o", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.889645"}
+2025-08-01 09:09:20,889 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpzmosxd3o
+2025-08-01 09:09:20,891 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "some-id", "new_data_length": 0, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:20.891333"}
+2025-08-01 09:09:20,891 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "New data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "some-id",
+    "new_data_length": 0,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:20.891569",
+  "traceback": null
+}
+2025-08-01 09:09:20,923 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp4z58ils7", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.923592"}
+2025-08-01 09:09:20,924 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp4z58ils7", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.924164"}
+2025-08-01 09:09:20,924 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp4z58ils7
+2025-08-01 09:09:20,927 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": "nonexistent-id"}, "user_id": null, "timestamp": "2025-08-01T09:09:20.927320"}
+2025-08-01 09:09:20,927 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": "nonexistent-id"
+  },
+  "timestamp": "2025-08-01T09:09:20.927699",
+  "traceback": null
+}
+2025-08-01 09:09:20,960 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmplz05lf_y", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.960424"}
+2025-08-01 09:09:20,960 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmplz05lf_y", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.960636"}
+2025-08-01 09:09:20,960 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmplz05lf_y
+2025-08-01 09:09:20,961 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": ""}, "user_id": null, "timestamp": "2025-08-01T09:09:20.961794"}
+2025-08-01 09:09:20,961 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": ""
+  },
+  "timestamp": "2025-08-01T09:09:20.961962",
+  "traceback": null
+}
+2025-08-01 09:09:20,994 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpaakw01wa", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:20.994908"}
+2025-08-01 09:09:20,995 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpaakw01wa", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:20.995165"}
+2025-08-01 09:09:21,009 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpaakw01wa
+2025-08-01 09:09:21,015 - data_management - WARNING - store_data:97 - Invalid data_type 'invalid_type', using auto-classification
+2025-08-01 09:09:21,023 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": "invalid_type", "has_tags": false, "has_metadata": false, "entry_id": "fe81c60c-c1da-46bd-8a93-60b377e70ea0", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:09:21.023255"}
+2025-08-01 09:09:21,023 - data_management - INFO - store_data:154 - Successfully stored data entry fe81c60c-c1da-46bd-8a93-60b377e70ea0 of type document
+2025-08-01 09:09:21,058 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmew21r89", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.058099"}
+2025-08-01 09:09:21,058 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmew21r89", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.058481"}
+2025-08-01 09:09:21,058 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpmew21r89
+2025-08-01 09:09:21,069 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 23, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "26f9c252-93e8-4050-8de8-a3346574d85f", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:09:21.069365"}
+2025-08-01 09:09:21,071 - data_management - INFO - store_data:154 - Successfully stored data entry 26f9c252-93e8-4050-8de8-a3346574d85f of type personal_info
+2025-08-01 09:09:21,074 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "search_data", "success": true, "details": {"operation": "search_data", "query_length": 12, "has_filters": false, "limit": 10, "results_count": 1, "filters_applied": {}}, "user_id": null, "timestamp": "2025-08-01T09:09:21.074058"}
+2025-08-01 09:09:21,074 - data_management - INFO - search_data:248 - Search for 'Nguyễn Văn A' returned 1 results
+2025-08-01 09:09:21,077 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "update_data", "success": true, "details": {"operation": "update_data", "identifier": "26f9c252-93e8-4050-8de8-a3346574d85f", "new_data_length": 23, "has_new_tags": false, "has_new_metadata": false, "old_data_type": "personal_info", "new_data_type": "personal_info", "changes": {"content_changed": true, "data_type_changed": false, "tags_changed": false, "metadata_changed": false}}, "user_id": null, "timestamp": "2025-08-01T09:09:21.077197"}
+2025-08-01 09:09:21,077 - data_management - INFO - update_data:360 - Successfully updated data entry 26f9c252-93e8-4050-8de8-a3346574d85f
+2025-08-01 09:09:21,079 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "delete_data", "success": true, "details": {"operation": "delete_data", "identifier": "26f9c252-93e8-4050-8de8-a3346574d85f", "data_type": "personal_info", "was_encrypted": true}, "user_id": null, "timestamp": "2025-08-01T09:09:21.079510"}
+2025-08-01 09:09:21,079 - data_management - INFO - delete_data:423 - Successfully deleted data entry 26f9c252-93e8-4050-8de8-a3346574d85f
+2025-08-01 09:09:21,120 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpi7phyfps", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.120373"}
+2025-08-01 09:09:21,120 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpi7phyfps", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.120778"}
+2025-08-01 09:09:21,120 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpi7phyfps
+2025-08-01 09:09:21,123 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:09:21.123827"}
+2025-08-01 09:09:21,124 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Failed to store data: Disk full",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 9,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:09:21.124514",
+  "traceback": null
+}
+2025-08-01 09:09:21,191 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2k65yg0p", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.191612"}
+2025-08-01 09:09:21,192 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2k65yg0p", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.192126"}
+2025-08-01 09:09:21,192 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp2k65yg0p
+2025-08-01 09:09:21,195 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 10, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:09:21.195546"}
+2025-08-01 09:09:21,195 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "search_error",
+  "error_message": "Search failed: Search index corrupted",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 10,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:09:21.195939",
+  "traceback": null
+}
+2025-08-01 09:09:21,242 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpxx8o6rbu", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.242160"}
+2025-08-01 09:09:21,322 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpsj1lc7lj", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.321935"}
+2025-08-01 09:09:21,349 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpklkycrwe", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.349218"}
+2025-08-01 09:09:21,384 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpyh8lwh3v", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.384647"}
+2025-08-01 09:09:21,420 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp04lo1nv_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.420561"}
+2025-08-01 09:09:21,673 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpdmznztt6", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.673136"}
+2025-08-01 09:09:21,702 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpat0d81h8", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.702179"}
+2025-08-01 09:09:21,702 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpat0d81h8", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.702411"}
+2025-08-01 09:09:21,702 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpat0d81h8
+2025-08-01 09:09:21,704 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "65d9b17e-917c-46ec-aeb6-a34a4b4de014", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:09:21.704436"}
+2025-08-01 09:09:21,704 - data_management - INFO - store_data:154 - Successfully stored data entry 65d9b17e-917c-46ec-aeb6-a34a4b4de014 of type document
+2025-08-01 09:09:21,705 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "536ffc31-c1e1-440b-82fb-cecd19a0ad11", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:09:21.705921"}
+2025-08-01 09:09:21,706 - data_management - INFO - store_data:154 - Successfully stored data entry 536ffc31-c1e1-440b-82fb-cecd19a0ad11 of type document
+2025-08-01 09:09:21,744 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpvrmaqwx2", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.744723"}
+2025-08-01 09:09:21,744 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpvrmaqwx2", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.744973"}
+2025-08-01 09:09:21,745 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpvrmaqwx2
+2025-08-01 09:09:21,748 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "56f11ca4-b649-45bd-b887-32d7884c4373", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:09:21.748206"}
+2025-08-01 09:09:21,748 - data_management - INFO - store_data:154 - Successfully stored data entry 56f11ca4-b649-45bd-b887-32d7884c4373 of type document
+2025-08-01 09:09:21,790 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpnnx98dq9", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:09:21.790255"}
+2025-08-01 09:09:21,790 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpnnx98dq9", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:09:21.790930"}
+2025-08-01 09:09:21,791 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpnnx98dq9
+2025-08-01 09:09:21,793 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 1",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:09:21.793411",
+  "traceback": null
+}
+2025-08-01 09:09:21,793 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Test error 2",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:09:21.793868",
+  "traceback": null
+}
+2025-08-01 09:09:21,794 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 3",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:09:21.794067",
+  "traceback": null
+}
+2025-08-01 09:09:21,834 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test validation error",
+  "error_details": {},
+  "context": {
+    "operation": "test"
+  },
+  "timestamp": "2025-08-01T09:09:21.834805",
+  "traceback": null
+}
+2025-08-01 09:09:21,836 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "test_operation", "success": true, "details": {"key": "value"}, "user_id": null, "timestamp": "2025-08-01T09:09:21.836809"}
+2025-08-01 09:09:21,837 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "failed_operation", "success": false, "details": {"error": "test"}, "user_id": null, "timestamp": "2025-08-01T09:09:21.836983"}
+2025-08-01 09:10:44,022 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpsnlo5ra4", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.022482"}
+2025-08-01 09:10:44,022 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpsnlo5ra4", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.022947"}
+2025-08-01 09:10:44,023 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpsnlo5ra4
+2025-08-01 09:10:44,026 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.026095"}
+2025-08-01 09:10:44,026 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.026603",
+  "traceback": null
+}
+2025-08-01 09:10:44,072 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmphfyphg_q", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.072756"}
+2025-08-01 09:10:44,073 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmphfyphg_q", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.073388"}
+2025-08-01 09:10:44,073 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmphfyphg_q
+2025-08-01 09:10:44,078 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.078704"}
+2025-08-01 09:10:44,079 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.079392",
+  "traceback": null
+}
+2025-08-01 09:10:44,113 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmnfvdmgr", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.113386"}
+2025-08-01 09:10:44,113 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmnfvdmgr", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.113602"}
+2025-08-01 09:10:44,113 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpmnfvdmgr
+2025-08-01 09:10:44,115 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 8, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.115030"}
+2025-08-01 09:10:44,115 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 8,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.115282",
+  "traceback": null
+}
+2025-08-01 09:10:44,145 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmplo8tb76x", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.144901"}
+2025-08-01 09:10:44,145 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmplo8tb76x", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.145307"}
+2025-08-01 09:10:44,146 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmplo8tb76x
+2025-08-01 09:10:44,148 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:10:44.148104"}
+2025-08-01 09:10:44,148 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:10:44.148352",
+  "traceback": null
+}
+2025-08-01 09:10:44,181 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2689rmdc", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.181424"}
+2025-08-01 09:10:44,181 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp2689rmdc", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.181670"}
+2025-08-01 09:10:44,181 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp2689rmdc
+2025-08-01 09:10:44,183 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:10:44.183567"}
+2025-08-01 09:10:44,183 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:10:44.183790",
+  "traceback": null
+}
+2025-08-01 09:10:44,293 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpa2dua9o5", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.293360"}
+2025-08-01 09:10:44,293 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpa2dua9o5", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.293644"}
+2025-08-01 09:10:44,293 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpa2dua9o5
+2025-08-01 09:10:44,295 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "nonexistent-id", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.295366"}
+2025-08-01 09:10:44,295 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "nonexistent-id",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.295602",
+  "traceback": null
+}
+2025-08-01 09:10:44,324 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp61loxksb", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.324539"}
+2025-08-01 09:10:44,324 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp61loxksb", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.324850"}
+2025-08-01 09:10:44,325 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp61loxksb
+2025-08-01 09:10:44,326 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.326430"}
+2025-08-01 09:10:44,326 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.326637",
+  "traceback": null
+}
+2025-08-01 09:10:44,354 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp1p2jmx0p", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.354460"}
+2025-08-01 09:10:44,354 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp1p2jmx0p", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.354829"}
+2025-08-01 09:10:44,355 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp1p2jmx0p
+2025-08-01 09:10:44,356 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "some-id", "new_data_length": 0, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.356916"}
+2025-08-01 09:10:44,357 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "New data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "some-id",
+    "new_data_length": 0,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.357237",
+  "traceback": null
+}
+2025-08-01 09:10:44,383 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp0ff2s035", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.383546"}
+2025-08-01 09:10:44,383 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp0ff2s035", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.383851"}
+2025-08-01 09:10:44,383 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp0ff2s035
+2025-08-01 09:10:44,385 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": "nonexistent-id"}, "user_id": null, "timestamp": "2025-08-01T09:10:44.385319"}
+2025-08-01 09:10:44,385 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": "nonexistent-id"
+  },
+  "timestamp": "2025-08-01T09:10:44.385505",
+  "traceback": null
+}
+2025-08-01 09:10:44,411 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp69519gy3", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.411362"}
+2025-08-01 09:10:44,411 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp69519gy3", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.411583"}
+2025-08-01 09:10:44,411 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp69519gy3
+2025-08-01 09:10:44,412 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": ""}, "user_id": null, "timestamp": "2025-08-01T09:10:44.412857"}
+2025-08-01 09:10:44,413 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": ""
+  },
+  "timestamp": "2025-08-01T09:10:44.413049",
+  "traceback": null
+}
+2025-08-01 09:10:44,509 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp5ueyu1se", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.509089"}
+2025-08-01 09:10:44,511 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp5ueyu1se", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.511484"}
+2025-08-01 09:10:44,511 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp5ueyu1se
+2025-08-01 09:10:44,515 - data_management - WARNING - store_data:97 - Invalid data_type 'invalid_type', using auto-classification
+2025-08-01 09:10:44,523 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": "invalid_type", "has_tags": false, "has_metadata": false, "entry_id": "5c1eed96-cc11-4355-bc1c-80e028b1a483", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:10:44.523051"}
+2025-08-01 09:10:44,523 - data_management - INFO - store_data:154 - Successfully stored data entry 5c1eed96-cc11-4355-bc1c-80e028b1a483 of type document
+2025-08-01 09:10:44,549 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp26pc6exi", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.549503"}
+2025-08-01 09:10:44,555 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp26pc6exi", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.555040"}
+2025-08-01 09:10:44,555 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp26pc6exi
+2025-08-01 09:10:44,562 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 23, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "06a0aa08-8d68-46c4-b211-527d78ccb359", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:10:44.562199"}
+2025-08-01 09:10:44,563 - data_management - INFO - store_data:154 - Successfully stored data entry 06a0aa08-8d68-46c4-b211-527d78ccb359 of type personal_info
+2025-08-01 09:10:44,564 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "search_data", "success": true, "details": {"operation": "search_data", "query_length": 12, "has_filters": false, "limit": 10, "results_count": 1, "filters_applied": {}}, "user_id": null, "timestamp": "2025-08-01T09:10:44.564749"}
+2025-08-01 09:10:44,564 - data_management - INFO - search_data:248 - Search for 'Nguyễn Văn A' returned 1 results
+2025-08-01 09:10:44,566 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "update_data", "success": true, "details": {"operation": "update_data", "identifier": "06a0aa08-8d68-46c4-b211-527d78ccb359", "new_data_length": 23, "has_new_tags": false, "has_new_metadata": false, "old_data_type": "personal_info", "new_data_type": "personal_info", "changes": {"content_changed": true, "data_type_changed": false, "tags_changed": false, "metadata_changed": false}}, "user_id": null, "timestamp": "2025-08-01T09:10:44.566930"}
+2025-08-01 09:10:44,567 - data_management - INFO - update_data:360 - Successfully updated data entry 06a0aa08-8d68-46c4-b211-527d78ccb359
+2025-08-01 09:10:44,569 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "delete_data", "success": true, "details": {"operation": "delete_data", "identifier": "06a0aa08-8d68-46c4-b211-527d78ccb359", "data_type": "personal_info", "was_encrypted": true}, "user_id": null, "timestamp": "2025-08-01T09:10:44.569853"}
+2025-08-01 09:10:44,570 - data_management - INFO - delete_data:423 - Successfully deleted data entry 06a0aa08-8d68-46c4-b211-527d78ccb359
+2025-08-01 09:10:44,596 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmwwsw85l", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.596673"}
+2025-08-01 09:10:44,596 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmwwsw85l", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.596938"}
+2025-08-01 09:10:44,597 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpmwwsw85l
+2025-08-01 09:10:44,598 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:10:44.598796"}
+2025-08-01 09:10:44,599 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Failed to store data: Disk full",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 9,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:10:44.598990",
+  "traceback": null
+}
+2025-08-01 09:10:44,626 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpvue5gmgo", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.626229"}
+2025-08-01 09:10:44,626 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpvue5gmgo", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:44.626462"}
+2025-08-01 09:10:44,626 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpvue5gmgo
+2025-08-01 09:10:44,628 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 10, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:10:44.628248"}
+2025-08-01 09:10:44,628 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "search_error",
+  "error_message": "Search failed: Search index corrupted",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 10,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:10:44.628505",
+  "traceback": null
+}
+2025-08-01 09:10:44,654 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpi1g5atx_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.654469"}
+2025-08-01 09:10:44,680 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpok6_mx4i", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.680559"}
+2025-08-01 09:10:44,778 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpakewx6sp", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.778707"}
+2025-08-01 09:10:44,809 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp67cfnvm3", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.809534"}
+2025-08-01 09:10:44,838 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpz721430_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:44.838479"}
+2025-08-01 09:10:45,146 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpp60_brpu", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:45.146394"}
+2025-08-01 09:10:45,175 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpfxdhjevb", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:45.175272"}
+2025-08-01 09:10:45,175 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpfxdhjevb", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:45.175488"}
+2025-08-01 09:10:45,176 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpfxdhjevb
+2025-08-01 09:10:45,179 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "7d1a4dab-1d2b-400e-a9c7-960a67d42b63", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:10:45.178948"}
+2025-08-01 09:10:45,179 - data_management - INFO - store_data:154 - Successfully stored data entry 7d1a4dab-1d2b-400e-a9c7-960a67d42b63 of type document
+2025-08-01 09:10:45,180 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "643f7ed6-3286-4ff8-9300-07385e34035e", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:10:45.180943"}
+2025-08-01 09:10:45,181 - data_management - INFO - store_data:154 - Successfully stored data entry 643f7ed6-3286-4ff8-9300-07385e34035e of type document
+2025-08-01 09:10:45,278 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmph_n9g1mb", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:45.278358"}
+2025-08-01 09:10:45,278 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmph_n9g1mb", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:45.278613"}
+2025-08-01 09:10:45,278 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmph_n9g1mb
+2025-08-01 09:10:45,280 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "a934ed39-de4d-4641-8f76-a97a797a993a", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:10:45.280774"}
+2025-08-01 09:10:45,280 - data_management - INFO - store_data:154 - Successfully stored data entry a934ed39-de4d-4641-8f76-a97a797a993a of type document
+2025-08-01 09:10:45,307 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmph7m3ysia", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:10:45.307616"}
+2025-08-01 09:10:45,308 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmph7m3ysia", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:10:45.307956"}
+2025-08-01 09:10:45,308 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmph7m3ysia
+2025-08-01 09:10:45,309 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 1",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:10:45.309248",
+  "traceback": null
+}
+2025-08-01 09:10:45,309 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Test error 2",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:10:45.309633",
+  "traceback": null
+}
+2025-08-01 09:10:45,309 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 3",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:10:45.309792",
+  "traceback": null
+}
+2025-08-01 09:10:45,329 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test validation error",
+  "error_details": {},
+  "context": {
+    "operation": "test"
+  },
+  "timestamp": "2025-08-01T09:10:45.329091",
+  "traceback": null
+}
+2025-08-01 09:10:45,330 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "test_operation", "success": true, "details": {"key": "value"}, "user_id": null, "timestamp": "2025-08-01T09:10:45.330803"}
+2025-08-01 09:10:45,331 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "failed_operation", "success": false, "details": {"error": "test"}, "user_id": null, "timestamp": "2025-08-01T09:10:45.331065"}
+2025-08-01 09:11:22,465 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp5irfz7as", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.465929"}
+2025-08-01 09:11:22,466 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp5irfz7as", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.466339"}
+2025-08-01 09:11:22,466 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp5irfz7as
+2025-08-01 09:11:22,468 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.468598"}
+2025-08-01 09:11:22,468 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.468784",
+  "traceback": null
+}
+2025-08-01 09:11:22,492 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpszx28pp2", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.492782"}
+2025-08-01 09:11:22,493 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpszx28pp2", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.492994"}
+2025-08-01 09:11:22,493 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpszx28pp2
+2025-08-01 09:11:22,494 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.494311"}
+2025-08-01 09:11:22,494 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.494515",
+  "traceback": null
+}
+2025-08-01 09:11:22,517 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp8qibk_8r", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.517682"}
+2025-08-01 09:11:22,517 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp8qibk_8r", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.517964"}
+2025-08-01 09:11:22,518 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp8qibk_8r
+2025-08-01 09:11:22,520 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 8, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.520010"}
+2025-08-01 09:11:22,520 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 8,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.520234",
+  "traceback": null
+}
+2025-08-01 09:11:22,600 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp374hibkl", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.600219"}
+2025-08-01 09:11:22,600 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp374hibkl", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.600471"}
+2025-08-01 09:11:22,600 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp374hibkl
+2025-08-01 09:11:22,602 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:11:22.602079"}
+2025-08-01 09:11:22,602 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:11:22.602344",
+  "traceback": null
+}
+2025-08-01 09:11:22,625 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpxn6pmbuz", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.625472"}
+2025-08-01 09:11:22,625 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpxn6pmbuz", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.625682"}
+2025-08-01 09:11:22,625 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpxn6pmbuz
+2025-08-01 09:11:22,626 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 0, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:11:22.626925"}
+2025-08-01 09:11:22,627 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Search query cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 0,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:11:22.627091",
+  "traceback": null
+}
+2025-08-01 09:11:22,650 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpb05p8dii", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.650423"}
+2025-08-01 09:11:22,650 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpb05p8dii", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.650699"}
+2025-08-01 09:11:22,650 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpb05p8dii
+2025-08-01 09:11:22,651 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "nonexistent-id", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.651934"}
+2025-08-01 09:11:22,652 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "nonexistent-id",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.652099",
+  "traceback": null
+}
+2025-08-01 09:11:22,676 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzyqhwpd1", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.676091"}
+2025-08-01 09:11:22,676 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzyqhwpd1", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.676365"}
+2025-08-01 09:11:22,676 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpzyqhwpd1
+2025-08-01 09:11:22,677 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "", "new_data_length": 8, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.677667"}
+2025-08-01 09:11:22,677 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "",
+    "new_data_length": 8,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.677884",
+  "traceback": null
+}
+2025-08-01 09:11:22,701 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmptxk6ywx4", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.701860"}
+2025-08-01 09:11:22,702 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmptxk6ywx4", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.702073"}
+2025-08-01 09:11:22,702 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmptxk6ywx4
+2025-08-01 09:11:22,703 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "update_data", "success": false, "details": {"operation": "update_data", "identifier": "some-id", "new_data_length": 0, "has_new_tags": false, "has_new_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.703246"}
+2025-08-01 09:11:22,703 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "New data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "update_data",
+    "identifier": "some-id",
+    "new_data_length": 0,
+    "has_new_tags": false,
+    "has_new_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.703416",
+  "traceback": null
+}
+2025-08-01 09:11:22,727 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzslo00ok", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.727883"}
+2025-08-01 09:11:22,728 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpzslo00ok", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.728214"}
+2025-08-01 09:11:22,728 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpzslo00ok
+2025-08-01 09:11:22,729 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": "nonexistent-id"}, "user_id": null, "timestamp": "2025-08-01T09:11:22.729695"}
+2025-08-01 09:11:22,729 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry with ID 'nonexistent-id' not found",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": "nonexistent-id"
+  },
+  "timestamp": "2025-08-01T09:11:22.729888",
+  "traceback": null
+}
+2025-08-01 09:11:22,752 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp740b7ss_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.752749"}
+2025-08-01 09:11:22,752 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp740b7ss_", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.752947"}
+2025-08-01 09:11:22,764 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp740b7ss_
+2025-08-01 09:11:22,765 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "delete_data", "success": false, "details": {"operation": "delete_data", "identifier": ""}, "user_id": null, "timestamp": "2025-08-01T09:11:22.765873"}
+2025-08-01 09:11:22,766 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Entry identifier cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "delete_data",
+    "identifier": ""
+  },
+  "timestamp": "2025-08-01T09:11:22.766090",
+  "traceback": null
+}
+2025-08-01 09:11:22,834 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp9lqyz96f", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.834027"}
+2025-08-01 09:11:22,834 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp9lqyz96f", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.834295"}
+2025-08-01 09:11:22,834 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp9lqyz96f
+2025-08-01 09:11:22,836 - data_management - WARNING - store_data:97 - Invalid data_type 'invalid_type', using auto-classification
+2025-08-01 09:11:22,842 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": "invalid_type", "has_tags": false, "has_metadata": false, "entry_id": "35e53c6d-7265-47df-9d35-772a46046502", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:11:22.842869"}
+2025-08-01 09:11:22,843 - data_management - INFO - store_data:154 - Successfully stored data entry 35e53c6d-7265-47df-9d35-772a46046502 of type document
+2025-08-01 09:11:22,866 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpy2m0pe6y", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.866851"}
+2025-08-01 09:11:22,867 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpy2m0pe6y", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.867224"}
+2025-08-01 09:11:22,867 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpy2m0pe6y
+2025-08-01 09:11:22,872 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 23, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "284b584c-1e8a-436c-9ae2-90878b9a744f", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:11:22.872046"}
+2025-08-01 09:11:22,873 - data_management - INFO - store_data:154 - Successfully stored data entry 284b584c-1e8a-436c-9ae2-90878b9a744f of type personal_info
+2025-08-01 09:11:22,874 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "search_data", "success": true, "details": {"operation": "search_data", "query_length": 12, "has_filters": false, "limit": 10, "results_count": 1, "filters_applied": {}}, "user_id": null, "timestamp": "2025-08-01T09:11:22.874549"}
+2025-08-01 09:11:22,874 - data_management - INFO - search_data:248 - Search for 'Nguyễn Văn A' returned 1 results
+2025-08-01 09:11:22,876 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "update_data", "success": true, "details": {"operation": "update_data", "identifier": "284b584c-1e8a-436c-9ae2-90878b9a744f", "new_data_length": 23, "has_new_tags": false, "has_new_metadata": false, "old_data_type": "personal_info", "new_data_type": "personal_info", "changes": {"content_changed": true, "data_type_changed": false, "tags_changed": false, "metadata_changed": false}}, "user_id": null, "timestamp": "2025-08-01T09:11:22.876305"}
+2025-08-01 09:11:22,876 - data_management - INFO - update_data:360 - Successfully updated data entry 284b584c-1e8a-436c-9ae2-90878b9a744f
+2025-08-01 09:11:22,879 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "delete_data", "success": true, "details": {"operation": "delete_data", "identifier": "284b584c-1e8a-436c-9ae2-90878b9a744f", "data_type": "personal_info", "was_encrypted": true}, "user_id": null, "timestamp": "2025-08-01T09:11:22.879008"}
+2025-08-01 09:11:22,879 - data_management - INFO - delete_data:423 - Successfully deleted data entry 284b584c-1e8a-436c-9ae2-90878b9a744f
+2025-08-01 09:11:22,917 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpd2fv7z6e", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.917115"}
+2025-08-01 09:11:22,917 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpd2fv7z6e", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.917327"}
+2025-08-01 09:11:22,917 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpd2fv7z6e
+2025-08-01 09:11:22,919 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:11:22.919669"}
+2025-08-01 09:11:22,920 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Failed to store data: Disk full",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 9,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:11:22.919962",
+  "traceback": null
+}
+2025-08-01 09:11:22,948 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmcn5ln31", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.948479"}
+2025-08-01 09:11:22,948 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpmcn5ln31", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:22.948756"}
+2025-08-01 09:11:22,948 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpmcn5ln31
+2025-08-01 09:11:22,950 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "search_data", "success": false, "details": {"operation": "search_data", "query_length": 10, "has_filters": false, "limit": 10}, "user_id": null, "timestamp": "2025-08-01T09:11:22.950637"}
+2025-08-01 09:11:22,950 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "search_error",
+  "error_message": "Search failed: Search index corrupted",
+  "error_details": {},
+  "context": {
+    "operation": "search_data",
+    "query_length": 10,
+    "has_filters": false,
+    "limit": 10
+  },
+  "timestamp": "2025-08-01T09:11:22.950876",
+  "traceback": null
+}
+2025-08-01 09:11:22,974 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp03q6v3cr", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.974547"}
+2025-08-01 09:11:22,999 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpg2wn8afa", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:22.999455"}
+2025-08-01 09:11:23,023 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmps99k8z6s", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.023628"}
+2025-08-01 09:11:23,114 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpnfy73_ly", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.114520"}
+2025-08-01 09:11:23,139 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpf233ioti", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.139333"}
+2025-08-01 09:11:23,171 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp_ld7ep85", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.171743"}
+2025-08-01 09:11:23,194 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpokj0grll", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.194830"}
+2025-08-01 09:11:23,220 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpdt4lqm6e", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.220558"}
+2025-08-01 09:11:23,220 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpdt4lqm6e", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:23.220877"}
+2025-08-01 09:11:23,221 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpdt4lqm6e
+2025-08-01 09:11:23,223 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "bbe51689-f47f-42d6-a5f2-6c5bf5c1fba9", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:11:23.223107"}
+2025-08-01 09:11:23,223 - data_management - INFO - store_data:154 - Successfully stored data entry bbe51689-f47f-42d6-a5f2-6c5bf5c1fba9 of type document
+2025-08-01 09:11:23,224 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 11, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "0f76a247-ef72-45f5-a7cd-3d7b749ecf0e", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:11:23.224330"}
+2025-08-01 09:11:23,224 - data_management - INFO - store_data:154 - Successfully stored data entry 0f76a247-ef72-45f5-a7cd-3d7b749ecf0e of type document
+2025-08-01 09:11:23,248 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp21gdilf_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.248247"}
+2025-08-01 09:11:23,248 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmp21gdilf_", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:23.248470"}
+2025-08-01 09:11:23,248 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmp21gdilf_
+2025-08-01 09:11:23,250 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 9, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "ee775847-6d1b-4e65-8122-aa920a6d9ebf", "classified_type": "document", "is_encrypted": false, "confidence": 0.3}, "user_id": null, "timestamp": "2025-08-01T09:11:23.250525"}
+2025-08-01 09:11:23,250 - data_management - INFO - store_data:154 - Successfully stored data entry ee775847-6d1b-4e65-8122-aa920a6d9ebf of type document
+2025-08-01 09:11:23,273 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpttgrf0w_", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:11:23.273200"}
+2025-08-01 09:11:23,273 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmpttgrf0w_", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:11:23.273548"}
+2025-08-01 09:11:23,273 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmpttgrf0w_
+2025-08-01 09:11:23,274 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 1",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:11:23.274529",
+  "traceback": null
+}
+2025-08-01 09:11:23,274 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "storage_error",
+  "error_message": "Test error 2",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:11:23.274758",
+  "traceback": null
+}
+2025-08-01 09:11:23,274 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test error 3",
+  "error_details": {},
+  "context": {},
+  "timestamp": "2025-08-01T09:11:23.274872",
+  "traceback": null
+}
+2025-08-01 09:11:23,346 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Test validation error",
+  "error_details": {},
+  "context": {
+    "operation": "test"
+  },
+  "timestamp": "2025-08-01T09:11:23.346930",
+  "traceback": null
+}
+2025-08-01 09:11:23,348 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "test_operation", "success": true, "details": {"key": "value"}, "user_id": null, "timestamp": "2025-08-01T09:11:23.348265"}
+2025-08-01 09:11:23,348 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "failed_operation", "success": false, "details": {"error": "test"}, "user_id": null, "timestamp": "2025-08-01T09:11:23.348359"}
+2025-08-01 09:16:50,065 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "user_data", "entries_loaded": 4, "index_size": 28}, "user_id": null, "timestamp": "2025-08-01T09:16:50.065847"}
+2025-08-01 09:16:50,066 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "user_data", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:16:50.066279"}
+2025-08-01 09:16:50,066 - data_management - INFO - __init__:55 - DataManager initialized with storage path: user_data
+2025-08-01 09:16:50,383 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 120, "data_type": null, "has_tags": false, "has_metadata": false, "entry_id": "f7eb536e-1efd-4a2c-a4eb-c23829015f49", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.383643"}
+2025-08-01 09:16:50,384 - data_management - INFO - store_data:154 - Successfully stored data entry f7eb536e-1efd-4a2c-a4eb-c23829015f49 of type personal_info
+2025-08-01 09:16:50,385 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "search_data", "success": true, "details": {"operation": "search_data", "query_length": 15, "has_filters": false, "limit": 10, "results_count": 3, "filters_applied": {}}, "user_id": null, "timestamp": "2025-08-01T09:16:50.385804"}
+2025-08-01 09:16:50,385 - data_management - INFO - search_data:248 - Search for 'Nguyễn Văn Minh' returned 3 results
+2025-08-01 09:16:50,398 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "update_data", "success": true, "details": {"operation": "update_data", "identifier": "f7eb536e-1efd-4a2c-a4eb-c23829015f49", "new_data_length": 54, "has_new_tags": false, "has_new_metadata": false, "old_data_type": "personal_info", "new_data_type": "personal_info", "changes": {"content_changed": true, "data_type_changed": false, "tags_changed": false, "metadata_changed": false}}, "user_id": null, "timestamp": "2025-08-01T09:16:50.398709"}
+2025-08-01 09:16:50,398 - data_management - INFO - update_data:360 - Successfully updated data entry f7eb536e-1efd-4a2c-a4eb-c23829015f49
+2025-08-01 09:16:50,401 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "delete_data", "success": true, "details": {"operation": "delete_data", "identifier": "f7eb536e-1efd-4a2c-a4eb-c23829015f49", "data_type": "personal_info", "was_encrypted": true}, "user_id": null, "timestamp": "2025-08-01T09:16:50.401179"}
+2025-08-01 09:16:50,401 - data_management - INFO - delete_data:423 - Successfully deleted data entry f7eb536e-1efd-4a2c-a4eb-c23829015f49
+2025-08-01 09:16:50,464 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmprj1dfyr0", "entries_loaded": 0, "index_size": 0}, "user_id": null, "timestamp": "2025-08-01T09:16:50.464027"}
+2025-08-01 09:16:50,464 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmprj1dfyr0", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:16:50.464583"}
+2025-08-01 09:16:50,465 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmprj1dfyr0
+2025-08-01 09:16:50,467 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 120, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "026760f2-0117-401f-94c6-3bc57c879e75", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.467441"}
+2025-08-01 09:16:50,467 - data_management - INFO - store_data:154 - Successfully stored data entry 026760f2-0117-401f-94c6-3bc57c879e75 of type personal_info
+2025-08-01 09:16:50,480 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 136, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "9e23e731-5b20-47ab-9b16-5af46fcaad88", "classified_type": "contact", "is_encrypted": true, "confidence": 1.0}, "user_id": null, "timestamp": "2025-08-01T09:16:50.480232"}
+2025-08-01 09:16:50,481 - data_management - INFO - store_data:154 - Successfully stored data entry 9e23e731-5b20-47ab-9b16-5af46fcaad88 of type contact
+2025-08-01 09:16:50,486 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 120, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "e7bbf0b7-549e-408c-a6fe-c79bd896a44d", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.486324"}
+2025-08-01 09:16:50,486 - data_management - INFO - store_data:154 - Successfully stored data entry e7bbf0b7-549e-408c-a6fe-c79bd896a44d of type personal_info
+2025-08-01 09:16:50,488 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 95, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "5481223c-484c-4849-992e-03117a282440", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.488253"}
+2025-08-01 09:16:50,488 - data_management - INFO - store_data:154 - Successfully stored data entry 5481223c-484c-4849-992e-03117a282440 of type personal_info
+2025-08-01 09:16:50,490 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 77, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "df882805-b035-4cbc-a746-750efae137f8", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.490074"}
+2025-08-01 09:16:50,491 - data_management - INFO - store_data:154 - Successfully stored data entry df882805-b035-4cbc-a746-750efae137f8 of type personal_info
+2025-08-01 09:16:50,492 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 98, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "b9afd2c3-cb49-427e-afa6-071025146f38", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.492874"}
+2025-08-01 09:16:50,493 - data_management - INFO - store_data:154 - Successfully stored data entry b9afd2c3-cb49-427e-afa6-071025146f38 of type personal_info
+2025-08-01 09:16:50,494 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 93, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "e5caba9d-bc9a-4d9d-8e20-438b54c8af29", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.494661"}
+2025-08-01 09:16:50,494 - data_management - INFO - store_data:154 - Successfully stored data entry e5caba9d-bc9a-4d9d-8e20-438b54c8af29 of type personal_info
+2025-08-01 09:16:50,496 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 82, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "3040fe9f-f8c7-4659-8cee-52577beec7d2", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.496531"}
+2025-08-01 09:16:50,496 - data_management - INFO - store_data:154 - Successfully stored data entry 3040fe9f-f8c7-4659-8cee-52577beec7d2 of type personal_info
+2025-08-01 09:16:50,499 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "store_data", "success": true, "details": {"operation": "store_data", "data_length": 86, "data_type": null, "has_tags": true, "has_metadata": false, "entry_id": "3f883ac3-2032-4125-b315-775295b20ce7", "classified_type": "personal_info", "is_encrypted": true, "confidence": 0.8}, "user_id": null, "timestamp": "2025-08-01T09:16:50.499306"}
+2025-08-01 09:16:50,499 - data_management - INFO - store_data:154 - Successfully stored data entry 3f883ac3-2032-4125-b315-775295b20ce7 of type personal_info
+2025-08-01 09:16:50,550 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "knowledge_base_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmprj1dfyr0", "entries_loaded": 9, "index_size": 139}, "user_id": null, "timestamp": "2025-08-01T09:16:50.550424"}
+2025-08-01 09:16:50,550 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "data_manager_init", "success": true, "details": {"storage_path": "C:\\Users\\cuong\\AppData\\Local\\Temp\\tmprj1dfyr0", "components_initialized": ["knowledge_base", "classifier", "search_engine"]}, "user_id": null, "timestamp": "2025-08-01T09:16:50.550775"}
+2025-08-01 09:16:50,550 - data_management - INFO - __init__:55 - DataManager initialized with storage path: C:\Users\cuong\AppData\Local\Temp\tmprj1dfyr0
+2025-08-01 09:16:50,551 - data_management - INFO - log_operation:311 - Operation completed: {"operation": "search_data", "success": true, "details": {"operation": "search_data", "query_length": 15, "has_filters": false, "limit": 10, "results_count": 1, "filters_applied": {}}, "user_id": null, "timestamp": "2025-08-01T09:16:50.551414"}
+2025-08-01 09:16:50,551 - data_management - INFO - search_data:248 - Search for 'Nguyễn Văn Minh' returned 1 results
+2025-08-01 09:16:50,568 - data_management - WARNING - log_operation:313 - Operation failed: {"operation": "store_data", "success": false, "details": {"operation": "store_data", "data_length": 0, "data_type": null, "has_tags": false, "has_metadata": false}, "user_id": null, "timestamp": "2025-08-01T09:16:50.568194"}
+2025-08-01 09:16:50,568 - data_management - ERROR - handle_error:213 - Error occurred: {
+  "error_type": "validation_error",
+  "error_message": "Data content cannot be empty",
+  "error_details": {},
+  "context": {
+    "operation": "store_data",
+    "data_length": 0,
+    "data_type": null,
+    "has_tags": false,
+    "has_metadata": false
+  },
+  "timestamp": "2025-08-01T09:16:50.568565",
+  "traceback": null
+}
